@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Generador de Contraseñas Seguras</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Generador de Contraseñas Seguras</h1>
+    </header>
+    <main>
+      <section id="generator" aria-labelledby="generator-title">
+        <h2 id="generator-title"><picture>
+          <source media="(C)" srcset="">
+          <img src="" alt="">
+        </picture>Crear contraseña</h2>
+        <div id="output">
+          <label for="passwordOutput">Contraseña</label>
+          <div id="field">
+            <input id="passwordOutput" type="text" inputmode="text" autocomplete="off" spellcheck="false" readonly aria-describedby="passwordHelp" placeholder="Pulsa “Generar” para crear una contraseña" />
+            <button id="copyBtn" type="button" title="Copiar contraseña al portapapeles" disabled>Copiar</button>
+          </div>
+          <p id="passwordHelp">La contraseña incluye mayúsculas, minúsculas, números y símbolos.</p>
+        </div>
+        <form id="generatorForm" novalidate>
+          <div id="lengthControl">
+            <label for="lengthRange">Longitud</label>
+            <div id="lengthRow">
+              <input id="lengthRange" type="range" min="6" max="20" value="12" step="1" aria-valuemin="6" aria-valuemax="20" aria-valuenow="12" aria-label="Longitud de la contraseña"/>
+              <output id="lengthValue" for="lengthRange" aria-live="polite">12</output>
+            </div>
+          </div>
+          <div id="actions">
+            <button id="generateBtn" type="submit" title="Generar una nueva contraseña">Generar</button>
+          </div>
+        </form>
+        <div id="copyToast" role="status" aria-live="polite" aria-atomic="true">¡Contraseña copiada!</div>
+      </section>
+    </main>
+    <footer>
+      <p id="siteNote">Consejo: Usa una longitud mayor para mayor seguridad.</p>
+    </footer>
+  </body>
+</html>
